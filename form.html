@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Event Registration Form</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="form.html">Register</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="summary.html">Summary</a></li>
+    </ul>
+</nav>
+
+<main>
+<section class="form-section">
+<form id="registrationForm">
+
+<label>Full Name</label>
+<input type="text" id="name" required>
+<span class="error" id="nameError"></span>
+
+<label>Email</label>
+<input type="email" id="email" required>
+<span class="error" id="emailError"></span>
+
+<label>Phone</label>
+<input type="tel" id="phone" pattern="[0-9]{10}" required>
+<span class="error" id="phoneError"></span>
+
+<label>Ticket Type</label>
+<select id="ticket" required>
+<option value="">Select Ticket</option>
+<option value="800">Standard - ₹800</option>
+<option value="1500">VIP - ₹1500</option>
+<option value="2500">Premium - ₹2500</option>
+</select>
+
+<label>Number of Tickets</label>
+<input type="number" id="quantity" min="1" value="1">
+
+<label>Total Amount</label>
+<input type="text" id="total" readonly>
+
+<label>
+<input type="checkbox" id="terms"> Accept Terms & Conditions
+</label>
+
+<button type="submit" id="submitBtn" disabled>Register</button>
+
+</form>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Event Management</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
